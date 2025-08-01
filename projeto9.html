@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consórcio Flex</title>
+    <link rel="stylesheet" href="proj.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #f4f4f4;
+    }
+
+    .contrato-container,
+    .pagamento-container {
+        max-width: 500px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: white;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+    }
+
+    input,
+    button {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        background-color: #008CBA;
+        color: white;
+        cursor: pointer;
+    }
+
+</style>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logof.png" alt="Logotipo">
+        </div>
+
+        <input type="checkbox" id="menu-mobile">
+        <label for="menu-mobile" class="menu-toggle">&#9776;</label>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projeto3.html">Quem somos</a></li>
+                <li><a href="projeto.html">Planos</a></li>
+                <li><a href="projeto5.html">Motos</a></li>
+                <li><a href="projeto4.html">Carros</a></li>
+                <li><a href="projeto6.html">Casas</a></li>
+            </ul>
+        </nav>
+
+        <div class="pes">
+            <input type="text" placeholder="Pesquisar...">
+            <button>Buscar</button>
+        </div>
+    </header>
+
+    <div class="contrato-container" id="contrato">
+        <h2>Contrato de Pagamento</h2>
+        <p>Ao prosseguir, você concorda com nossos termos e condições descritos abaixo.</p>
+        <br>
+        <p><strong>Termos do contrato:</strong>
+            <br><br>
+            <strong> 1. OBJETO DO CONTRATO</strong>
+            <br>
+            1.1. O presente contrato tem como objetivo a adesão do cliente ao sistema de consórcio administrado pela
+            Consórcio Flex, que oferece soluções financeiras para aquisição de veículos (carros e motos), imóveis
+            (casas) e outros bens, por meio de planos acessíveis.
+            <br>
+            1.2. O consorciado participará de um grupo para aquisição do bem escolhido, conforme condições estipuladas
+            neste contrato.
+            <br>
+            <strong>2. CONDIÇÕES DE PARTICIPAÇÃO</strong>
+            <br>
+            2.1. O cliente deverá realizar o pagamento das parcelas mensais de acordo com o plano escolhido.
+
+            2.2. O pagamento poderá ser efetuado por meio de boleto bancário, débito automático ou cartão de crédito,
+            conforme disponibilidade da administradora.
+
+            2.3. O valor das parcelas pode sofrer reajustes conforme índices econômicos e variação do bem contratado.
+
+            <br>
+            <strong>3. FORMA DE CONTEMPLAÇÃO</strong>
+            <br>
+            3.1. A contemplação do consorciado poderá ocorrer de duas maneiras: Sorteio mensal realizado entre todos os
+            participantes do grupo; Lance, onde o consorciado pode ofertar um valor antecipado para aumentar suas
+            chances de contemplação.
+
+            3.2. A contemplação garante ao consorciado o direito de utilizar a carta de crédito para aquisição do bem
+            escolhido.
+
+            <br>
+            <strong>4. DIREITOS E OBRIGAÇÕES DO CONSORCIADO</strong>
+            <br>
+            4.1. O consorciado tem o direito de: ✅ Participar dos sorteios e lances para contemplação; ✅ Utilizar a
+            carta de crédito após contemplação; ✅ Solicitar informações sobre seu grupo e posição no sistema.
+            <br>
+            4.2. O consorciado se compromete a: ✅ Efetuar o pagamento das parcelas dentro do prazo estipulado; ✅ Cumprir
+            com todas as regras do grupo de consórcio; ✅ Fornecer documentação correta no momento da contemplação.
+
+            <br>
+
+            <strong>5. CANCELAMENTO E DESISTÊNCIA</strong>
+            <br>
+            5.1. O consorciado poderá solicitar a desistência do grupo, sendo ressarcido conforme regras do contrato.
+
+            5.2. Em caso de inadimplência, o consorciado poderá ser retirado do grupo e terá direito ao reembolso
+            conforme percentuais estabelecidos pela administradora.
+
+            <br>
+
+            <strong>6. DISPOSIÇÕES FINAIS</strong>
+            <br>
+            6.1. O presente contrato entra em vigor na data de assinatura pelo cliente.
+
+            6.2. Qualquer alteração nas condições deste contrato será previamente comunicada aos consorciados.
+
+            6.3. O cliente declara que leu e compreendeu todas as cláusulas deste contrato, concordando com os termos
+            estabelecidos.
+        </p>
+        <br><br>
+        <label for="aceito"><strong>Eu li e aceito os termos.</strong> </label>
+        <input type="checkbox" id="aceito">
+        <br>
+        <button onclick="prosseguirPagamento()">Confirmar e Prosseguir</button>
+    </div>
+
+    <div class="pagamento-container" id="pagamento" style="display: none;">
+        <h2>Dados de Pagamento</h2>
+        <form action="processar_pagamento.php" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+
+            <label for="rg">RG:</label>
+            <input type="text" id="rg" name="rg" required>
+
+            <label for="cpf">CPF:</label>
+            <input type="text" id="cpf" name="cpf" required>
+
+            <label for="cartao">Número do Cartão:</label>
+            <input type="text" id="cartao" name="cartao" required>
+
+            <label for="validade">Data de Validade:</label>
+            <input type="text" id="validade" name="validade" required>
+
+            <label for="cvv">Código de Segurança:</label>
+            <input type="text" id="cvv" name="cvv" required>
+
+            <button type="submit">Finalizar Pagamento</button>
+        </form>
+    </div>
+
+    <script>
+        function prosseguirPagamento() {
+            var checkbox = document.getElementById("aceito");
+            if (checkbox.checked) {
+                document.getElementById("contrato").style.display = "none";
+                document.getElementById("pagamento").style.display = "block";
+            } else {
+                alert("Você precisa aceitar os termos antes de prosseguir.");
+            }
+        }
+    </script>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section about">
+            <h2>Sobre a Flex Consórcio</h2>
+            <p>A Flex Consórcio é uma das maiores administradoras de consórcio do país, oferecendo soluções para aquisição de **carros, motos e imóveis** com segurança e planejamento.</p>
+        </div>
+
+        <div class="footer-section contact">
+            <h2>Contato</h2>
+            <p><strong>Telefone:</strong> (11) 9999-8888</p>
+            <p><strong>Email:</strong> contato@flexconsorcio.com.br</p>
+            <p><strong>Endereço:</strong> Av. Paulista, 1234 - São Paulo, SP</p>
+        </div>
+
+        <div class="footer-section social">
+            <h2>Nos siga</h2>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.7e9375d5-26a4-4702-bb17-c140827dc762?w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2" alt="Instagram">
+            </a>
+            <a href="https://pt-br.facebook.com/" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.bd9fe677-7c85-47ab-8566-0c675761d6d5?w=32&h=32&qlt=97&pcl=fffffa&o=6&pid=1.2" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.bf5d349c-bfc5-4a0e-88e8-94f3213f6f93?w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2" alt="LinkedIn">
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Flex Consórcio | Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+
+</body>
+
+</html>

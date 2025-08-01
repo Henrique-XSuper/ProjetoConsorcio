@@ -1,0 +1,535 @@
+    /* Reset de margens e preenchimentos */
+    /* Reset de margens e preenchimentos */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+    }
+
+    /* Estilo do cabeçalho */
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #97b5f1;
+        padding: 10px 20px;
+        color: #fff;
+        position: relative;
+    }
+
+    /*estilo logotipo*/
+    .logo img {
+        height: 70px;
+    }
+
+    .menu {
+        display: flex;
+        list-style: none;
+    }
+
+    .menu li {
+        margin: 0 15px;
+    }
+
+    .menu li a {
+        color: rgb(234, 247, 247);
+        text-decoration: none;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .menu li a:hover {
+        background-color: rgb(120, 154, 248);
+        border-radius: 10px;
+    }
+
+    /*estilo da barra de pesquisa */
+    .pes {
+        display: flex;
+        align-items: center;
+    }
+
+    .pes input[type="text"] {
+        padding: 10px;
+        border-radius: 5px 20px;
+        width: 100%;
+        border: none;
+        outline: none;
+    }
+
+    .pes button {
+        margin-left: 5px;
+        padding: 5px 10px;
+        border: none;
+        background-color: #555;
+        color: #fff;
+        cursor: pointer;
+        border-radius: 20px;
+    }
+
+    .menu-toggle {
+        display: none;
+        font-size: 24px;
+        color: #fff;
+        cursor: pointer;
+    }
+
+    #menu-mobile {
+        display: none;
+    }
+
+
+
+
+    .dropbtn {
+        background-color: white;
+        color: black;
+        padding: 16px;
+        font-size: 18px;
+        border: solid #555;
+        cursor: pointer;
+        transition: backgroud-color 0.3s;
+        border-radius: 10px;
+    }
+
+    .dropdown {
+        position: absolute;
+        padding: 20px 50px;
+        right: 0;
+        /* Alinha o dropdown à direita */
+        display: inline-block;
+    }
+
+    .dropdown-content {
+        display: none;
+        /*esconde o conteudo por padrao*/
+        position: absolute;
+        background-color: #eceef3;
+        min-width: 160px;
+        /* largura minima de conteudo*/
+        padding: 2px;
+        box-shadow: 0px 8px 16px 0px;
+        z-index: 1;
+        /*garante que o conteudo fique empilhado de elementos 
+            posicionados */
+    }
+
+    .dropdown-content a {
+        color: black;
+        padding: 12px 16px;
+        text-decoration: none;
+        display: block;
+        border: solid #fff;
+    }
+
+    .dropdown-content a {
+        background-color: #f1f1f1;
+
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+    }
+
+    .dropdown:hover .dropbtn {
+        background-color: rgb(167, 165, 165);
+    }
+
+
+    .carousel {
+        width: 100%;
+        max-width: 2110px;
+        /* Agora mais largo */
+        height: 700px;
+        position: relative;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+        border: solid 5px black;
+        /* Corrigido */
+    }
+
+    .slides {
+        display: flex;
+        width: 400%;
+        /* Ajustado para conter todas as imagens corretamente */
+        animation: slideAnimation 10s infinite;
+        /* Troca automática */
+    }
+
+    .slide {
+        width: 100%;
+        flex-shrink: 0;
+    }
+
+    .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border: solid 5px #080808;
+    }
+
+    /* Animação para trocar as imagens uma por vez */
+
+    @keyframes slideAnimation {
+
+        0%,
+        25% {
+            transform: translateX(0%);
+        }
+
+        /* Primeira imagem */
+        26%,
+        50% {
+            transform: translateX(-100%);
+        }
+
+        /* Segunda imagem */
+        51%,
+        75% {
+            transform: translateX(-200%);
+        }
+
+        /* Terceira imagem */
+        76%,
+        100% {
+            transform: translateX(-300%);
+        }
+
+        /* Quarta imagem */
+    }
+
+    .right-text {
+        text-align: right;
+        background-color: #97b5f1;
+        padding: 20px;
+        margin-bottom: 20px;
+        font-size: 18px;
+        /* Corrigido */
+    }
+
+
+    .simulador {
+        width: 100%;
+        max-width: 600px;
+        /* Define um tamanho máximo */
+        padding: 50px;
+        /* Ajusta o espaçamento interno */
+        border: solid 5px #080808;
+        /* Borda visível */
+        border-radius: 10px;
+        /* Borda arredondada */
+        text-align: center;
+        background-color: #97b5f1;
+        margin: auto;
+        /* Centraliza na página */
+        margin-top: 50px;
+        box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+        /* Adiciona sombra para destaque */
+    }
+
+    .simulador h2 {
+        font-size: 24px;
+        color: white;
+    }
+
+    .simulador input {
+        width: 80%;
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        text-align: center;
+    }
+
+    .simulador output {
+        font-size: 24px;
+        font-weight: bold;
+        color: #fff;
+    }
+
+
+     .box {
+            width: 250px;
+            right:100px;
+            background-color: rgba(204, 204, 204, 0.9);
+            padding: 20px;
+            border-radius: 5px;
+            text-align: left;
+            font-size: 16px;
+            font-weight: bold;
+            color: #333;
+            margin-top: 20px;
+            position: absolute;
+            right: 25%;
+            transform: translateX(50%);
+        }
+
+          .planos-container {
+            align-items: flex-start; /* Alinha os elementos ao topo */
+            display: flex;
+            /* Deixa os planos lado a lado */
+            justify-content: space-around;
+            align-items: flex-start; /* Alinha os elementos ao topo */
+            /* Distribui os planos com espaço uniforme */
+            /* Alinha verticalmente */
+            max-width: 1200px;
+            /* Define um limite máximo */
+            margin: auto;
+            /* Centraliza na página */
+            gap: 20px;
+            /* Espaço entre os elementos */
+        }
+
+        .plano {
+            flex: 1;
+            max-width: 300px;
+            /* Define um tamanho adequado */
+            padding: 20px;
+            border: solid 2px #080808;
+            border-radius: 10px;
+            background-color: #f0f0f0;
+            text-align: center;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+            /* Efeito de sombra */
+            margin-top: 35px;
+        }
+
+        .plano h3 {
+            font-size: 22px;
+            color: #333;
+        }
+
+        .plano p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .plano button {
+            padding: 10px 20px;
+            background-color: #008CBA;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+
+.somos-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border: solid 2px #080808;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    margin-top: 2%;
+}
+
+.somos-container h2 {
+    font-size: 26px;
+    color: #333;
+}
+
+.somos-container p {
+    font-size: 18px;
+    color: #070707;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+
+.carros-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+    margin-top: 5%;
+}
+
+.carro {
+    width: 280px;
+    padding: 20px;
+    border: solid 2px #080808;
+    border-radius: 10px;
+    background-color: #f0f0f0;
+    text-align: center;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.carro img {
+    width: 100%;
+    height: 200px; /* Define uma altura fixa para todas as imagens */
+    object-fit: cover; /* Ajusta a imagem sem distorcer, cortando o excesso */
+    border-radius: 10px;
+}
+
+.carro button {
+    padding: 10px 20px;
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.carro button:hover {
+    background-color: #006494;
+}
+
+  .login-btn{
+      background-color: #97b5f1;
+      border: none;
+    }
+
+    .support-btn{
+      background-color: #97b5f1;
+      border: none;
+    }
+    .user-button{
+      background-color: #97b5f1;
+      border: none;
+    }
+
+footer {
+    background-color: #93b2ec;
+    color: rgb(5, 5, 5);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 10px;
+}
+
+.footer-section h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section img {
+    width: 32px;
+    height: 32px;
+    margin: 5px;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    font-size: 14px;
+    border-top: 1px solid #f7f4f4;
+    padding-top: 10px;
+}
+
+        
+
+        /* Media Query para smartphones (menor que 768px) */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem; /* Reduz o padding em telas menores */
+                display: inline-block;
+            }
+
+            h1 {
+                font-size: 1.5rem; /* Ajusta o tamanho do título em telas pequenas */
+            }
+
+            p {
+                font-size: 1rem; /* Ajusta o tamanho da fonte em smartphones */
+            }
+
+                .menu {
+        display: flex;
+        list-style: none;
+    }
+
+    .menu li {
+        margin: 0 15px;
+    }
+
+    .menu li a {
+        color: rgb(234, 247, 247);
+        text-decoration: none;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .menu li a:hover {
+        background-color: rgb(120, 154, 248);
+        border-radius: 10px;
+    }
+
+
+       .menu {
+        display: flex;
+        list-style: none;
+    }
+
+    .menu li a {
+        color: rgb(234, 247, 247);
+        text-decoration: none;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+        padding: 10px;
+    }
+
+    .menu li a:hover {
+        background-color: rgb(120, 154, 248);
+        border-radius: 10px;
+    }
+
+     
+    .side-by-side {
+        flex-direction: column; /* Empilha os elementos no mobile */
+        text-align: center;
+    }
+
+    .planos-container {
+        flex-direction: column; /* Exibe planos um abaixo do outro */
+    }
+
+    .text-box, .right-text {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .carousel {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+        }

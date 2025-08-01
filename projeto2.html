@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consorcio Flex</title>
+    <link rel="stylesheet" href="proj.css">
+    <!-- Link para Font Awesome -->
+</head>
+<style>
+
+</style>
+<body>
+
+    <header>
+        <!-- Logotipo à esquerda -->
+        <div class="logo">
+            <img src="logof.png" alt="Logotipo">
+        </div>
+
+        <!-- Toggle do menu para mobile, controlado pelo checkbox -->
+        <input type="checkbox" id="menu-mobile">
+        <label for="menu-mobile" class="menu-toggle">&#9776;</label>
+
+        <!-- Menu para desktop e mobile -->
+        <nav>
+            <ul class="menu">
+                <!-- Links de navegação principais -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="projeto3.html">Quem somos</a></li>
+                <li><a href="projeto.html">planos</a></li>
+                <li><a href="projeto5.html">Motos</a></li>
+                <li><a href="projeto4.html">Carros</a></li>
+                <li><a href="projeto6.html">Casas</a></li>
+
+            </ul>
+        </nav>
+
+        <!-- Barra de pesquisa -->
+        <div class="pes">
+            <input type="text" placeholder="Pesquisar...">
+            <button>Buscar</button>
+        </div>
+    </header>
+
+
+    <div class="box">
+        <p>O crédito será corrigido anualmente, ou seja, será atualizado, garantindo o poder de compra no momento da
+            contemplação.
+            Os reajustes são fixados por indicadores econômicos, sendo o IPCA (Índice de Preço ao Consumidor Amplo), que
+            mede a taxa de inflação, utilizado para consórcio de automóveis
+        </p>
+
+    </div>
+
+    <div class="simulador">
+        <h2>Simulação de Consórcio</h2>
+        <hr><br>
+        <form
+            oninput="resultado.value = ((parseFloat(a.value) + parseFloat(b.value) + parseFloat(c.value) + parseFloat(d.value)) / parseFloat(e.value)) || 0">
+
+            <label for="a">Valor total do bem:</label>
+            <input type="number" id="a" placeholder="Digite o valor total">
+            <br>
+
+            <label for="b">Valor de credito:</label>
+            <input type="number" id="b" placeholder="Valor de credito">
+            <br>
+            <label for="c">Seguro:</label>
+            <br>
+            <input type="number" id="c" placeholder="Digite o valor do seguro">
+            <br>
+            <label for="d">FGTS:</label>
+            <br>
+            <input type="number" id="d" placeholder="Digite o valor do FGTS">
+            <br>
+
+            <label for="e">Número de parcelas:</label>
+            <input type="number" id="e" placeholder="Digite o número de parcelas">
+            <br>
+            <span>Valor das parcelas: </span>
+            <output name="resultado">0</output>
+        </form>
+    </div>
+    <br><br><br><br>
+
+  <footer>
+    <div class="footer-content">
+        <div class="footer-section about">
+            <h2>Sobre a Flex Consórcio</h2>
+            <p>A Flex Consórcio é uma das maiores administradoras de consórcio do país, oferecendo soluções para aquisição de **carros, motos e imóveis** com segurança e planejamento.</p>
+        </div>
+
+        <div class="footer-section contact">
+            <h2>Contato</h2>
+            <p><strong>Telefone:</strong> (11) 9999-8888</p>
+            <p><strong>Email:</strong> contato@flexconsorcio.com.br</p>
+            <p><strong>Endereço:</strong> Av. Paulista, 1234 - São Paulo, SP</p>
+        </div>
+
+        <div class="footer-section social">
+            <h2>Nos siga</h2>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.7e9375d5-26a4-4702-bb17-c140827dc762?w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2" alt="Instagram">
+            </a>
+            <a href="https://pt-br.facebook.com/" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.bd9fe677-7c85-47ab-8566-0c675761d6d5?w=32&h=32&qlt=97&pcl=fffffa&o=6&pid=1.2" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+                <img src="https://th.bing.com/th/id/ODLS.bf5d349c-bfc5-4a0e-88e8-94f3213f6f93?w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2" alt="LinkedIn">
+            </a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Flex Consórcio | Todos os direitos reservados.</p>
+    </div>
+</footer>
+</body>
+
+</html>
